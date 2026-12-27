@@ -1,6 +1,6 @@
 # ROSH: Online Clothing Store Management System
 
-A desktop application for a modest-wear store, built with Python, PyQt6 and Microsoft SQL Server. Database course project by Group 8.
+A desktop application for a modest-wear store, built with Python, PyQt6 and Microsoft SQL Server.
 
 ## Features
 
